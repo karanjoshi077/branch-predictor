@@ -1,0 +1,2246 @@
+[
+ {
+  "name": "onebit",
+  "bits": 65536,
+  "syn": {
+   "alternate": {
+    "miss": 451566,
+    "acc": 54.84,
+    "mpki": 90.335
+   },
+   "biased": {
+    "miss": 118588,
+    "acc": 88.14,
+    "mpki": 23.723
+   },
+   "correlated": {
+    "miss": 500143,
+    "acc": 49.99,
+    "mpki": 100.061
+   },
+   "large": {
+    "miss": 364652,
+    "acc": 63.53,
+    "mpki": 72.954
+   },
+   "loops": {
+    "miss": 359244,
+    "acc": 64.08,
+    "mpki": 71.815
+   },
+   "mixed": {
+    "miss": 325873,
+    "acc": 67.41,
+    "mpki": 65.171
+   }
+  },
+  "syn_mpki": 70.67649999999999,
+  "syn_acc": 64.665,
+  "lu_cb_mpki": 23.825,
+  "lu_cb_acc": 88.08666666666666,
+  "lu_ncb_mpki": 1.992,
+  "lu_ncb_acc": 99.005,
+  "group": "main",
+  "key": "onebit"
+ },
+ {
+  "name": "twobit",
+  "bits": 65536,
+  "syn": {
+   "alternate": {
+    "miss": 232358,
+    "acc": 76.76,
+    "mpki": 46.483
+   },
+   "biased": {
+    "miss": 68982,
+    "acc": 93.1,
+    "mpki": 13.799
+   },
+   "correlated": {
+    "miss": 500763,
+    "acc": 49.92,
+    "mpki": 100.185
+   },
+   "large": {
+    "miss": 262655,
+    "acc": 73.73,
+    "mpki": 52.548
+   },
+   "loops": {
+    "miss": 179614,
+    "acc": 82.04,
+    "mpki": 35.906
+   },
+   "mixed": {
+    "miss": 196276,
+    "acc": 80.37,
+    "mpki": 39.253
+   }
+  },
+  "syn_mpki": 48.028999999999996,
+  "syn_acc": 75.98666666666666,
+  "lu_cb_mpki": 11.944,
+  "lu_cb_acc": 94.02833333333335,
+  "lu_ncb_mpki": 1.111,
+  "lu_ncb_acc": 99.44500000000001,
+  "group": "main",
+  "key": "twobit"
+ },
+ {
+  "name": "gshare",
+  "bits": 32782,
+  "syn": {
+   "alternate": {
+    "miss": 58386,
+    "acc": 94.16,
+    "mpki": 11.68
+   },
+   "biased": {
+    "miss": 120917,
+    "acc": 87.91,
+    "mpki": 24.188
+   },
+   "correlated": {
+    "miss": 146897,
+    "acc": 85.31,
+    "mpki": 29.389
+   },
+   "large": {
+    "miss": 417251,
+    "acc": 58.27,
+    "mpki": 83.477
+   },
+   "loops": {
+    "miss": 41330,
+    "acc": 95.87,
+    "mpki": 8.262
+   },
+   "mixed": {
+    "miss": 171404,
+    "acc": 82.86,
+    "mpki": 34.279
+   }
+  },
+  "syn_mpki": 31.879166666666666,
+  "syn_acc": 84.06333333333333,
+  "lu_cb_mpki": 11.716,
+  "lu_cb_acc": 94.14166666666667,
+  "lu_ncb_mpki": 1.034,
+  "lu_ncb_acc": 99.48333333333333,
+  "group": "main",
+  "key": "gshare"
+ },
+ {
+  "name": "tournament",
+  "bits": 59405,
+  "syn": {
+   "alternate": {
+    "miss": 45845,
+    "acc": 95.42,
+    "mpki": 9.171
+   },
+   "biased": {
+    "miss": 68488,
+    "acc": 93.15,
+    "mpki": 13.7
+   },
+   "correlated": {
+    "miss": 146189,
+    "acc": 85.38,
+    "mpki": 29.247
+   },
+   "large": {
+    "miss": 421688,
+    "acc": 57.83,
+    "mpki": 84.365
+   },
+   "loops": {
+    "miss": 11244,
+    "acc": 98.88,
+    "mpki": 2.248
+   },
+   "mixed": {
+    "miss": 94544,
+    "acc": 90.55,
+    "mpki": 18.908
+   }
+  },
+  "syn_mpki": 26.273166666666665,
+  "syn_acc": 86.86833333333334,
+  "lu_cb_mpki": 11.614,
+  "lu_cb_acc": 94.19333333333333,
+  "lu_ncb_mpki": 0.979,
+  "lu_ncb_acc": 99.51166666666667,
+  "group": "main",
+  "key": "tournament"
+ },
+ {
+  "name": "mine",
+  "bits": 65330,
+  "syn": {
+   "alternate": {
+    "miss": 42700,
+    "acc": 95.73,
+    "mpki": 8.542
+   },
+   "biased": {
+    "miss": 61254,
+    "acc": 93.87,
+    "mpki": 12.253
+   },
+   "correlated": {
+    "miss": 134468,
+    "acc": 86.55,
+    "mpki": 26.902
+   },
+   "large": {
+    "miss": 263879,
+    "acc": 73.61,
+    "mpki": 52.793
+   },
+   "loops": {
+    "miss": 160,
+    "acc": 99.98,
+    "mpki": 0.032
+   },
+   "mixed": {
+    "miss": 65338,
+    "acc": 93.47,
+    "mpki": 13.067
+   }
+  },
+  "syn_mpki": 18.9315,
+  "syn_acc": 90.53500000000001,
+  "lu_cb_mpki": 0.128,
+  "lu_cb_acc": 99.93666666666667,
+  "lu_ncb_mpki": 0.106,
+  "lu_ncb_acc": 99.94833333333332,
+  "group": "main",
+  "key": "mine"
+ },
+ {
+  "name": "8",
+  "bits": 256,
+  "syn": {
+   "alternate": {
+    "miss": 419549,
+    "acc": 58.05,
+    "mpki": 83.93
+   },
+   "biased": {
+    "miss": 290139,
+    "acc": 70.99,
+    "mpki": 58.04
+   },
+   "correlated": {
+    "miss": 492009,
+    "acc": 50.8,
+    "mpki": 98.433
+   },
+   "large": {
+    "miss": 454756,
+    "acc": 54.52,
+    "mpki": 90.98
+   },
+   "loops": {
+    "miss": 357993,
+    "acc": 64.2,
+    "mpki": 71.565
+   },
+   "mixed": {
+    "miss": 421834,
+    "acc": 57.82,
+    "mpki": 84.362
+   }
+  },
+  "syn_mpki": 81.21833333333333,
+  "syn_acc": 59.39666666666667,
+  "group": "size_onebit",
+  "key": 8
+ },
+ {
+  "name": "9",
+  "bits": 512,
+  "syn": {
+   "alternate": {
+    "miss": 446852,
+    "acc": 55.31,
+    "mpki": 89.392
+   },
+   "biased": {
+    "miss": 215341,
+    "acc": 78.47,
+    "mpki": 43.077
+   },
+   "correlated": {
+    "miss": 492134,
+    "acc": 50.79,
+    "mpki": 98.458
+   },
+   "large": {
+    "miss": 453215,
+    "acc": 54.68,
+    "mpki": 90.672
+   },
+   "loops": {
+    "miss": 357993,
+    "acc": 64.2,
+    "mpki": 71.565
+   },
+   "mixed": {
+    "miss": 401748,
+    "acc": 59.83,
+    "mpki": 80.345
+   }
+  },
+  "syn_mpki": 78.91816666666666,
+  "syn_acc": 60.54666666666666,
+  "group": "size_onebit",
+  "key": 9
+ },
+ {
+  "name": "10",
+  "bits": 1024,
+  "syn": {
+   "alternate": {
+    "miss": 451566,
+    "acc": 54.84,
+    "mpki": 90.335
+   },
+   "biased": {
+    "miss": 199900,
+    "acc": 80.01,
+    "mpki": 39.988
+   },
+   "correlated": {
+    "miss": 500239,
+    "acc": 49.98,
+    "mpki": 100.08
+   },
+   "large": {
+    "miss": 452485,
+    "acc": 54.75,
+    "mpki": 90.526
+   },
+   "loops": {
+    "miss": 359244,
+    "acc": 64.08,
+    "mpki": 71.815
+   },
+   "mixed": {
+    "miss": 375854,
+    "acc": 62.41,
+    "mpki": 75.167
+   }
+  },
+  "syn_mpki": 77.98516666666667,
+  "syn_acc": 61.01166666666666,
+  "group": "size_onebit",
+  "key": 10
+ },
+ {
+  "name": "11",
+  "bits": 2048,
+  "syn": {
+   "alternate": {
+    "miss": 451566,
+    "acc": 54.84,
+    "mpki": 90.335
+   },
+   "biased": {
+    "miss": 156154,
+    "acc": 84.38,
+    "mpki": 31.237
+   },
+   "correlated": {
+    "miss": 500239,
+    "acc": 49.98,
+    "mpki": 100.08
+   },
+   "large": {
+    "miss": 457153,
+    "acc": 54.28,
+    "mpki": 91.46
+   },
+   "loops": {
+    "miss": 359244,
+    "acc": 64.08,
+    "mpki": 71.815
+   },
+   "mixed": {
+    "miss": 350097,
+    "acc": 64.99,
+    "mpki": 70.015
+   }
+  },
+  "syn_mpki": 75.82366666666667,
+  "syn_acc": 62.09166666666667,
+  "group": "size_onebit",
+  "key": 11
+ },
+ {
+  "name": "12",
+  "bits": 4096,
+  "syn": {
+   "alternate": {
+    "miss": 451566,
+    "acc": 54.84,
+    "mpki": 90.335
+   },
+   "biased": {
+    "miss": 140804,
+    "acc": 85.92,
+    "mpki": 28.167
+   },
+   "correlated": {
+    "miss": 500143,
+    "acc": 49.99,
+    "mpki": 100.061
+   },
+   "large": {
+    "miss": 456428,
+    "acc": 54.36,
+    "mpki": 91.315
+   },
+   "loops": {
+    "miss": 359244,
+    "acc": 64.08,
+    "mpki": 71.815
+   },
+   "mixed": {
+    "miss": 341935,
+    "acc": 65.81,
+    "mpki": 68.383
+   }
+  },
+  "syn_mpki": 75.01266666666668,
+  "syn_acc": 62.5,
+  "group": "size_onebit",
+  "key": 12
+ },
+ {
+  "name": "13",
+  "bits": 8192,
+  "syn": {
+   "alternate": {
+    "miss": 451566,
+    "acc": 54.84,
+    "mpki": 90.335
+   },
+   "biased": {
+    "miss": 140804,
+    "acc": 85.92,
+    "mpki": 28.167
+   },
+   "correlated": {
+    "miss": 500143,
+    "acc": 49.99,
+    "mpki": 100.061
+   },
+   "large": {
+    "miss": 446506,
+    "acc": 55.35,
+    "mpki": 89.33
+   },
+   "loops": {
+    "miss": 359244,
+    "acc": 64.08,
+    "mpki": 71.815
+   },
+   "mixed": {
+    "miss": 328385,
+    "acc": 67.16,
+    "mpki": 65.673
+   }
+  },
+  "syn_mpki": 74.23016666666666,
+  "syn_acc": 62.89000000000001,
+  "group": "size_onebit",
+  "key": 13
+ },
+ {
+  "name": "14",
+  "bits": 16384,
+  "syn": {
+   "alternate": {
+    "miss": 451566,
+    "acc": 54.84,
+    "mpki": 90.335
+   },
+   "biased": {
+    "miss": 126601,
+    "acc": 87.34,
+    "mpki": 25.325
+   },
+   "correlated": {
+    "miss": 500143,
+    "acc": 49.99,
+    "mpki": 100.061
+   },
+   "large": {
+    "miss": 423314,
+    "acc": 57.67,
+    "mpki": 84.69
+   },
+   "loops": {
+    "miss": 359244,
+    "acc": 64.08,
+    "mpki": 71.815
+   },
+   "mixed": {
+    "miss": 328364,
+    "acc": 67.16,
+    "mpki": 65.669
+   }
+  },
+  "syn_mpki": 72.9825,
+  "syn_acc": 63.51333333333333,
+  "group": "size_onebit",
+  "key": 14
+ },
+ {
+  "name": "15",
+  "bits": 32768,
+  "syn": {
+   "alternate": {
+    "miss": 451566,
+    "acc": 54.84,
+    "mpki": 90.335
+   },
+   "biased": {
+    "miss": 118588,
+    "acc": 88.14,
+    "mpki": 23.723
+   },
+   "correlated": {
+    "miss": 500143,
+    "acc": 49.99,
+    "mpki": 100.061
+   },
+   "large": {
+    "miss": 390589,
+    "acc": 60.94,
+    "mpki": 78.143
+   },
+   "loops": {
+    "miss": 359244,
+    "acc": 64.08,
+    "mpki": 71.815
+   },
+   "mixed": {
+    "miss": 325873,
+    "acc": 67.41,
+    "mpki": 65.171
+   }
+  },
+  "syn_mpki": 71.54133333333333,
+  "syn_acc": 64.23333333333333,
+  "group": "size_onebit",
+  "key": 15
+ },
+ {
+  "name": "16",
+  "bits": 65536,
+  "syn": {
+   "alternate": {
+    "miss": 451566,
+    "acc": 54.84,
+    "mpki": 90.335
+   },
+   "biased": {
+    "miss": 118588,
+    "acc": 88.14,
+    "mpki": 23.723
+   },
+   "correlated": {
+    "miss": 500143,
+    "acc": 49.99,
+    "mpki": 100.061
+   },
+   "large": {
+    "miss": 364652,
+    "acc": 63.53,
+    "mpki": 72.954
+   },
+   "loops": {
+    "miss": 359244,
+    "acc": 64.08,
+    "mpki": 71.815
+   },
+   "mixed": {
+    "miss": 325873,
+    "acc": 67.41,
+    "mpki": 65.171
+   }
+  },
+  "syn_mpki": 70.67649999999999,
+  "syn_acc": 64.665,
+  "group": "size_onebit",
+  "key": 16
+ },
+ {
+  "name": "8",
+  "bits": 512,
+  "syn": {
+   "alternate": {
+    "miss": 248347,
+    "acc": 75.17,
+    "mpki": 49.682
+   },
+   "biased": {
+    "miss": 179089,
+    "acc": 82.09,
+    "mpki": 35.825
+   },
+   "correlated": {
+    "miss": 497903,
+    "acc": 50.21,
+    "mpki": 99.613
+   },
+   "large": {
+    "miss": 420301,
+    "acc": 57.97,
+    "mpki": 84.087
+   },
+   "loops": {
+    "miss": 180239,
+    "acc": 81.98,
+    "mpki": 36.031
+   },
+   "mixed": {
+    "miss": 312374,
+    "acc": 68.76,
+    "mpki": 62.471
+   }
+  },
+  "syn_mpki": 61.28483333333333,
+  "syn_acc": 69.36333333333333,
+  "group": "size_twobit",
+  "key": 8
+ },
+ {
+  "name": "9",
+  "bits": 1024,
+  "syn": {
+   "alternate": {
+    "miss": 234706,
+    "acc": 76.53,
+    "mpki": 46.953
+   },
+   "biased": {
+    "miss": 124545,
+    "acc": 87.55,
+    "mpki": 24.914
+   },
+   "correlated": {
+    "miss": 497924,
+    "acc": 50.21,
+    "mpki": 99.617
+   },
+   "large": {
+    "miss": 422097,
+    "acc": 57.79,
+    "mpki": 84.446
+   },
+   "loops": {
+    "miss": 180239,
+    "acc": 81.98,
+    "mpki": 36.031
+   },
+   "mixed": {
+    "miss": 271777,
+    "acc": 72.82,
+    "mpki": 54.352
+   }
+  },
+  "syn_mpki": 57.71883333333333,
+  "syn_acc": 71.14666666666666,
+  "group": "size_twobit",
+  "key": 9
+ },
+ {
+  "name": "10",
+  "bits": 2048,
+  "syn": {
+   "alternate": {
+    "miss": 232358,
+    "acc": 76.76,
+    "mpki": 46.483
+   },
+   "biased": {
+    "miss": 114946,
+    "acc": 88.51,
+    "mpki": 22.994
+   },
+   "correlated": {
+    "miss": 500836,
+    "acc": 49.92,
+    "mpki": 100.199
+   },
+   "large": {
+    "miss": 422882,
+    "acc": 57.71,
+    "mpki": 84.603
+   },
+   "loops": {
+    "miss": 179614,
+    "acc": 82.04,
+    "mpki": 35.906
+   },
+   "mixed": {
+    "miss": 241414,
+    "acc": 75.86,
+    "mpki": 48.28
+   }
+  },
+  "syn_mpki": 56.41083333333333,
+  "syn_acc": 71.8,
+  "group": "size_twobit",
+  "key": 10
+ },
+ {
+  "name": "11",
+  "bits": 4096,
+  "syn": {
+   "alternate": {
+    "miss": 232358,
+    "acc": 76.76,
+    "mpki": 46.483
+   },
+   "biased": {
+    "miss": 89592,
+    "acc": 91.04,
+    "mpki": 17.922
+   },
+   "correlated": {
+    "miss": 500836,
+    "acc": 49.92,
+    "mpki": 100.199
+   },
+   "large": {
+    "miss": 425138,
+    "acc": 57.49,
+    "mpki": 85.055
+   },
+   "loops": {
+    "miss": 179614,
+    "acc": 82.04,
+    "mpki": 35.906
+   },
+   "mixed": {
+    "miss": 215012,
+    "acc": 78.5,
+    "mpki": 43.0
+   }
+  },
+  "syn_mpki": 54.76083333333333,
+  "syn_acc": 72.625,
+  "group": "size_twobit",
+  "key": 11
+ },
+ {
+  "name": "12",
+  "bits": 8192,
+  "syn": {
+   "alternate": {
+    "miss": 232358,
+    "acc": 76.76,
+    "mpki": 46.483
+   },
+   "biased": {
+    "miss": 80979,
+    "acc": 91.9,
+    "mpki": 16.199
+   },
+   "correlated": {
+    "miss": 500763,
+    "acc": 49.92,
+    "mpki": 100.185
+   },
+   "large": {
+    "miss": 405761,
+    "acc": 59.42,
+    "mpki": 81.178
+   },
+   "loops": {
+    "miss": 179614,
+    "acc": 82.04,
+    "mpki": 35.906
+   },
+   "mixed": {
+    "miss": 207480,
+    "acc": 79.25,
+    "mpki": 41.494
+   }
+  },
+  "syn_mpki": 53.57416666666666,
+  "syn_acc": 73.215,
+  "group": "size_twobit",
+  "key": 12
+ },
+ {
+  "name": "13",
+  "bits": 16384,
+  "syn": {
+   "alternate": {
+    "miss": 232358,
+    "acc": 76.76,
+    "mpki": 46.483
+   },
+   "biased": {
+    "miss": 80979,
+    "acc": 91.9,
+    "mpki": 16.199
+   },
+   "correlated": {
+    "miss": 500763,
+    "acc": 49.92,
+    "mpki": 100.185
+   },
+   "large": {
+    "miss": 359463,
+    "acc": 64.05,
+    "mpki": 71.916
+   },
+   "loops": {
+    "miss": 179614,
+    "acc": 82.04,
+    "mpki": 35.906
+   },
+   "mixed": {
+    "miss": 199138,
+    "acc": 80.09,
+    "mpki": 39.825
+   }
+  },
+  "syn_mpki": 51.75233333333333,
+  "syn_acc": 74.12666666666667,
+  "group": "size_twobit",
+  "key": 13
+ },
+ {
+  "name": "14",
+  "bits": 32768,
+  "syn": {
+   "alternate": {
+    "miss": 232358,
+    "acc": 76.76,
+    "mpki": 46.483
+   },
+   "biased": {
+    "miss": 73037,
+    "acc": 92.7,
+    "mpki": 14.61
+   },
+   "correlated": {
+    "miss": 500763,
+    "acc": 49.92,
+    "mpki": 100.185
+   },
+   "large": {
+    "miss": 306768,
+    "acc": 69.32,
+    "mpki": 61.373
+   },
+   "loops": {
+    "miss": 179614,
+    "acc": 82.04,
+    "mpki": 35.906
+   },
+   "mixed": {
+    "miss": 198365,
+    "acc": 80.16,
+    "mpki": 39.671
+   }
+  },
+  "syn_mpki": 49.70466666666667,
+  "syn_acc": 75.14999999999999,
+  "group": "size_twobit",
+  "key": 14
+ },
+ {
+  "name": "15",
+  "bits": 65536,
+  "syn": {
+   "alternate": {
+    "miss": 232358,
+    "acc": 76.76,
+    "mpki": 46.483
+   },
+   "biased": {
+    "miss": 68982,
+    "acc": 93.1,
+    "mpki": 13.799
+   },
+   "correlated": {
+    "miss": 500763,
+    "acc": 49.92,
+    "mpki": 100.185
+   },
+   "large": {
+    "miss": 262655,
+    "acc": 73.73,
+    "mpki": 52.548
+   },
+   "loops": {
+    "miss": 179614,
+    "acc": 82.04,
+    "mpki": 35.906
+   },
+   "mixed": {
+    "miss": 196276,
+    "acc": 80.37,
+    "mpki": 39.253
+   }
+  },
+  "syn_mpki": 48.028999999999996,
+  "syn_acc": 75.98666666666666,
+  "group": "size_twobit",
+  "key": 15
+ },
+ {
+  "name": "8",
+  "bits": 520,
+  "syn": {
+   "alternate": {
+    "miss": 183405,
+    "acc": 81.66,
+    "mpki": 36.69
+   },
+   "biased": {
+    "miss": 293072,
+    "acc": 70.69,
+    "mpki": 58.627
+   },
+   "correlated": {
+    "miss": 320503,
+    "acc": 67.95,
+    "mpki": 64.121
+   },
+   "large": {
+    "miss": 421182,
+    "acc": 57.88,
+    "mpki": 84.263
+   },
+   "loops": {
+    "miss": 116402,
+    "acc": 88.36,
+    "mpki": 23.269
+   },
+   "mixed": {
+    "miss": 401539,
+    "acc": 59.85,
+    "mpki": 80.303
+   }
+  },
+  "syn_mpki": 57.87883333333334,
+  "syn_acc": 71.065,
+  "group": "size_gshare",
+  "key": 8
+ },
+ {
+  "name": "9",
+  "bits": 1033,
+  "syn": {
+   "alternate": {
+    "miss": 137119,
+    "acc": 86.29,
+    "mpki": 27.43
+   },
+   "biased": {
+    "miss": 248603,
+    "acc": 75.14,
+    "mpki": 49.731
+   },
+   "correlated": {
+    "miss": 268806,
+    "acc": 73.12,
+    "mpki": 53.778
+   },
+   "large": {
+    "miss": 422216,
+    "acc": 57.78,
+    "mpki": 84.47
+   },
+   "loops": {
+    "miss": 86546,
+    "acc": 91.35,
+    "mpki": 17.301
+   },
+   "mixed": {
+    "miss": 358189,
+    "acc": 64.18,
+    "mpki": 71.634
+   }
+  },
+  "syn_mpki": 50.724,
+  "syn_acc": 74.64333333333333,
+  "group": "size_gshare",
+  "key": 9
+ },
+ {
+  "name": "10",
+  "bits": 2058,
+  "syn": {
+   "alternate": {
+    "miss": 107536,
+    "acc": 89.25,
+    "mpki": 21.512
+   },
+   "biased": {
+    "miss": 208879,
+    "acc": 79.11,
+    "mpki": 41.784
+   },
+   "correlated": {
+    "miss": 221669,
+    "acc": 77.83,
+    "mpki": 44.348
+   },
+   "large": {
+    "miss": 424874,
+    "acc": 57.51,
+    "mpki": 85.002
+   },
+   "loops": {
+    "miss": 74784,
+    "acc": 92.52,
+    "mpki": 14.95
+   },
+   "mixed": {
+    "miss": 312844,
+    "acc": 68.72,
+    "mpki": 62.565
+   }
+  },
+  "syn_mpki": 45.026833333333336,
+  "syn_acc": 77.49,
+  "group": "size_gshare",
+  "key": 10
+ },
+ {
+  "name": "11",
+  "bits": 4107,
+  "syn": {
+   "alternate": {
+    "miss": 77648,
+    "acc": 92.24,
+    "mpki": 15.533
+   },
+   "biased": {
+    "miss": 178528,
+    "acc": 82.15,
+    "mpki": 35.713
+   },
+   "correlated": {
+    "miss": 187703,
+    "acc": 81.23,
+    "mpki": 37.553
+   },
+   "large": {
+    "miss": 427642,
+    "acc": 57.24,
+    "mpki": 85.556
+   },
+   "loops": {
+    "miss": 64229,
+    "acc": 93.58,
+    "mpki": 12.84
+   },
+   "mixed": {
+    "miss": 269900,
+    "acc": 73.01,
+    "mpki": 53.977
+   }
+  },
+  "syn_mpki": 40.19533333333333,
+  "syn_acc": 79.90833333333333,
+  "group": "size_gshare",
+  "key": 11
+ },
+ {
+  "name": "12",
+  "bits": 8204,
+  "syn": {
+   "alternate": {
+    "miss": 70421,
+    "acc": 92.96,
+    "mpki": 14.088
+   },
+   "biased": {
+    "miss": 156703,
+    "acc": 84.33,
+    "mpki": 31.347
+   },
+   "correlated": {
+    "miss": 171836,
+    "acc": 82.82,
+    "mpki": 34.378
+   },
+   "large": {
+    "miss": 431402,
+    "acc": 56.86,
+    "mpki": 86.308
+   },
+   "loops": {
+    "miss": 55119,
+    "acc": 94.49,
+    "mpki": 11.019
+   },
+   "mixed": {
+    "miss": 227468,
+    "acc": 77.25,
+    "mpki": 45.491
+   }
+  },
+  "syn_mpki": 37.10516666666667,
+  "syn_acc": 81.45166666666667,
+  "group": "size_gshare",
+  "key": 12
+ },
+ {
+  "name": "13",
+  "bits": 16397,
+  "syn": {
+   "alternate": {
+    "miss": 62889,
+    "acc": 93.71,
+    "mpki": 12.581
+   },
+   "biased": {
+    "miss": 134800,
+    "acc": 86.52,
+    "mpki": 26.966
+   },
+   "correlated": {
+    "miss": 152966,
+    "acc": 84.7,
+    "mpki": 30.603
+   },
+   "large": {
+    "miss": 426995,
+    "acc": 57.3,
+    "mpki": 85.426
+   },
+   "loops": {
+    "miss": 41952,
+    "acc": 95.8,
+    "mpki": 8.386
+   },
+   "mixed": {
+    "miss": 195917,
+    "acc": 80.41,
+    "mpki": 39.181
+   }
+  },
+  "syn_mpki": 33.857166666666664,
+  "syn_acc": 83.07333333333334,
+  "group": "size_gshare",
+  "key": 13
+ },
+ {
+  "name": "14",
+  "bits": 32782,
+  "syn": {
+   "alternate": {
+    "miss": 58386,
+    "acc": 94.16,
+    "mpki": 11.68
+   },
+   "biased": {
+    "miss": 120917,
+    "acc": 87.91,
+    "mpki": 24.188
+   },
+   "correlated": {
+    "miss": 146897,
+    "acc": 85.31,
+    "mpki": 29.389
+   },
+   "large": {
+    "miss": 417251,
+    "acc": 58.27,
+    "mpki": 83.477
+   },
+   "loops": {
+    "miss": 41330,
+    "acc": 95.87,
+    "mpki": 8.262
+   },
+   "mixed": {
+    "miss": 171404,
+    "acc": 82.86,
+    "mpki": 34.279
+   }
+  },
+  "syn_mpki": 31.879166666666666,
+  "syn_acc": 84.06333333333333,
+  "group": "size_gshare",
+  "key": 14
+ },
+ {
+  "name": "0",
+  "bits": 32769,
+  "syn": {
+   "alternate": {
+    "miss": 232358,
+    "acc": 76.76,
+    "mpki": 46.483
+   },
+   "biased": {
+    "miss": 73037,
+    "acc": 92.7,
+    "mpki": 14.61
+   },
+   "correlated": {
+    "miss": 500763,
+    "acc": 49.92,
+    "mpki": 100.185
+   },
+   "large": {
+    "miss": 306768,
+    "acc": 69.32,
+    "mpki": 61.373
+   },
+   "loops": {
+    "miss": 179614,
+    "acc": 82.04,
+    "mpki": 35.906
+   },
+   "mixed": {
+    "miss": 198365,
+    "acc": 80.16,
+    "mpki": 39.671
+   }
+  },
+  "syn_mpki": 49.70466666666667,
+  "syn_acc": 75.14999999999999,
+  "group": "hist_gshare",
+  "key": 0
+ },
+ {
+  "name": "1",
+  "bits": 32769,
+  "syn": {
+   "alternate": {
+    "miss": 206899,
+    "acc": 79.31,
+    "mpki": 41.39
+   },
+   "biased": {
+    "miss": 69295,
+    "acc": 93.07,
+    "mpki": 13.862
+   },
+   "correlated": {
+    "miss": 133740,
+    "acc": 86.63,
+    "mpki": 26.757
+   },
+   "large": {
+    "miss": 307207,
+    "acc": 69.28,
+    "mpki": 61.461
+   },
+   "loops": {
+    "miss": 154491,
+    "acc": 84.55,
+    "mpki": 30.884
+   },
+   "mixed": {
+    "miss": 147831,
+    "acc": 85.22,
+    "mpki": 29.565
+   }
+  },
+  "syn_mpki": 33.9865,
+  "syn_acc": 83.01,
+  "group": "hist_gshare",
+  "key": 1
+ },
+ {
+  "name": "2",
+  "bits": 32770,
+  "syn": {
+   "alternate": {
+    "miss": 139187,
+    "acc": 86.08,
+    "mpki": 27.844
+   },
+   "biased": {
+    "miss": 65579,
+    "acc": 93.44,
+    "mpki": 13.119
+   },
+   "correlated": {
+    "miss": 133820,
+    "acc": 86.62,
+    "mpki": 26.773
+   },
+   "large": {
+    "miss": 325710,
+    "acc": 67.43,
+    "mpki": 65.163
+   },
+   "loops": {
+    "miss": 129958,
+    "acc": 87.0,
+    "mpki": 25.979
+   },
+   "mixed": {
+    "miss": 148189,
+    "acc": 85.18,
+    "mpki": 29.636
+   }
+  },
+  "syn_mpki": 31.419,
+  "syn_acc": 84.29166666666667,
+  "group": "hist_gshare",
+  "key": 2
+ },
+ {
+  "name": "4",
+  "bits": 32772,
+  "syn": {
+   "alternate": {
+    "miss": 103285,
+    "acc": 89.67,
+    "mpki": 20.662
+   },
+   "biased": {
+    "miss": 68631,
+    "acc": 93.14,
+    "mpki": 13.729
+   },
+   "correlated": {
+    "miss": 142569,
+    "acc": 85.74,
+    "mpki": 28.523
+   },
+   "large": {
+    "miss": 356705,
+    "acc": 64.33,
+    "mpki": 71.364
+   },
+   "loops": {
+    "miss": 77360,
+    "acc": 92.26,
+    "mpki": 15.465
+   },
+   "mixed": {
+    "miss": 141370,
+    "acc": 85.86,
+    "mpki": 28.272
+   }
+  },
+  "syn_mpki": 29.669166666666666,
+  "syn_acc": 85.16666666666667,
+  "group": "hist_gshare",
+  "key": 4
+ },
+ {
+  "name": "6",
+  "bits": 32774,
+  "syn": {
+   "alternate": {
+    "miss": 45364,
+    "acc": 95.46,
+    "mpki": 9.075
+   },
+   "biased": {
+    "miss": 71940,
+    "acc": 92.81,
+    "mpki": 14.391
+   },
+   "correlated": {
+    "miss": 147062,
+    "acc": 85.29,
+    "mpki": 29.422
+   },
+   "large": {
+    "miss": 378300,
+    "acc": 62.17,
+    "mpki": 75.684
+   },
+   "loops": {
+    "miss": 60030,
+    "acc": 94.0,
+    "mpki": 12.0
+   },
+   "mixed": {
+    "miss": 131124,
+    "acc": 86.89,
+    "mpki": 26.223
+   }
+  },
+  "syn_mpki": 27.799166666666665,
+  "syn_acc": 86.10333333333334,
+  "group": "hist_gshare",
+  "key": 6
+ },
+ {
+  "name": "8",
+  "bits": 32776,
+  "syn": {
+   "alternate": {
+    "miss": 47237,
+    "acc": 95.28,
+    "mpki": 9.45
+   },
+   "biased": {
+    "miss": 92457,
+    "acc": 90.75,
+    "mpki": 18.495
+   },
+   "correlated": {
+    "miss": 145164,
+    "acc": 85.48,
+    "mpki": 29.042
+   },
+   "large": {
+    "miss": 393942,
+    "acc": 60.61,
+    "mpki": 78.814
+   },
+   "loops": {
+    "miss": 43706,
+    "acc": 95.63,
+    "mpki": 8.737
+   },
+   "mixed": {
+    "miss": 140144,
+    "acc": 85.99,
+    "mpki": 28.027
+   }
+  },
+  "syn_mpki": 28.760833333333334,
+  "syn_acc": 85.62333333333333,
+  "group": "hist_gshare",
+  "key": 8
+ },
+ {
+  "name": "10",
+  "bits": 32778,
+  "syn": {
+   "alternate": {
+    "miss": 50468,
+    "acc": 94.95,
+    "mpki": 10.096
+   },
+   "biased": {
+    "miss": 89430,
+    "acc": 91.06,
+    "mpki": 17.89
+   },
+   "correlated": {
+    "miss": 145413,
+    "acc": 85.46,
+    "mpki": 29.092
+   },
+   "large": {
+    "miss": 405613,
+    "acc": 59.44,
+    "mpki": 81.148
+   },
+   "loops": {
+    "miss": 43055,
+    "acc": 95.69,
+    "mpki": 8.607
+   },
+   "mixed": {
+    "miss": 145403,
+    "acc": 85.46,
+    "mpki": 29.079
+   }
+  },
+  "syn_mpki": 29.31866666666667,
+  "syn_acc": 85.34333333333332,
+  "group": "hist_gshare",
+  "key": 10
+ },
+ {
+  "name": "12",
+  "bits": 32780,
+  "syn": {
+   "alternate": {
+    "miss": 51979,
+    "acc": 94.8,
+    "mpki": 10.398
+   },
+   "biased": {
+    "miss": 104767,
+    "acc": 89.52,
+    "mpki": 20.958
+   },
+   "correlated": {
+    "miss": 147559,
+    "acc": 85.24,
+    "mpki": 29.521
+   },
+   "large": {
+    "miss": 412099,
+    "acc": 58.79,
+    "mpki": 82.446
+   },
+   "loops": {
+    "miss": 38660,
+    "acc": 96.13,
+    "mpki": 7.728
+   },
+   "mixed": {
+    "miss": 158265,
+    "acc": 84.17,
+    "mpki": 31.651
+   }
+  },
+  "syn_mpki": 30.450333333333333,
+  "syn_acc": 84.77499999999999,
+  "group": "hist_gshare",
+  "key": 12
+ },
+ {
+  "name": "14",
+  "bits": 32782,
+  "syn": {
+   "alternate": {
+    "miss": 58386,
+    "acc": 94.16,
+    "mpki": 11.68
+   },
+   "biased": {
+    "miss": 120917,
+    "acc": 87.91,
+    "mpki": 24.188
+   },
+   "correlated": {
+    "miss": 146897,
+    "acc": 85.31,
+    "mpki": 29.389
+   },
+   "large": {
+    "miss": 417251,
+    "acc": 58.27,
+    "mpki": 83.477
+   },
+   "loops": {
+    "miss": 41330,
+    "acc": 95.87,
+    "mpki": 8.262
+   },
+   "mixed": {
+    "miss": 171404,
+    "acc": 82.86,
+    "mpki": 34.279
+   }
+  },
+  "syn_mpki": 31.879166666666666,
+  "syn_acc": 84.06333333333333,
+  "group": "hist_gshare",
+  "key": 14
+ },
+ {
+  "name": "11",
+  "bits": 36658,
+  "syn": {
+   "alternate": {
+    "miss": 42700,
+    "acc": 95.73,
+    "mpki": 8.542
+   },
+   "biased": {
+    "miss": 61258,
+    "acc": 93.87,
+    "mpki": 12.254
+   },
+   "correlated": {
+    "miss": 134331,
+    "acc": 86.57,
+    "mpki": 26.875
+   },
+   "large": {
+    "miss": 375387,
+    "acc": 62.46,
+    "mpki": 75.101
+   },
+   "loops": {
+    "miss": 160,
+    "acc": 99.98,
+    "mpki": 0.032
+   },
+   "mixed": {
+    "miss": 65384,
+    "acc": 93.46,
+    "mpki": 13.076
+   }
+  },
+  "syn_mpki": 22.646666666666665,
+  "syn_acc": 88.67833333333334,
+  "lu_cb_mpki": 0.134,
+  "lu_cb_acc": 99.93166666666667,
+  "lu_ncb_mpki": 0.107,
+  "lu_ncb_acc": 99.94833333333332,
+  "group": "size_mine",
+  "key": 11
+ },
+ {
+  "name": "12",
+  "bits": 40754,
+  "syn": {
+   "alternate": {
+    "miss": 42700,
+    "acc": 95.73,
+    "mpki": 8.542
+   },
+   "biased": {
+    "miss": 61266,
+    "acc": 93.87,
+    "mpki": 12.256
+   },
+   "correlated": {
+    "miss": 134468,
+    "acc": 86.55,
+    "mpki": 26.902
+   },
+   "large": {
+    "miss": 357535,
+    "acc": 64.25,
+    "mpki": 71.53
+   },
+   "loops": {
+    "miss": 160,
+    "acc": 99.98,
+    "mpki": 0.032
+   },
+   "mixed": {
+    "miss": 65064,
+    "acc": 93.49,
+    "mpki": 13.012
+   }
+  },
+  "syn_mpki": 22.045666666666666,
+  "syn_acc": 88.97833333333334,
+  "lu_cb_mpki": 0.13,
+  "lu_cb_acc": 99.935,
+  "lu_ncb_mpki": 0.104,
+  "lu_ncb_acc": 99.94833333333332,
+  "group": "size_mine",
+  "key": 12
+ },
+ {
+  "name": "13",
+  "bits": 48946,
+  "syn": {
+   "alternate": {
+    "miss": 42700,
+    "acc": 95.73,
+    "mpki": 8.542
+   },
+   "biased": {
+    "miss": 61206,
+    "acc": 93.88,
+    "mpki": 12.244
+   },
+   "correlated": {
+    "miss": 134468,
+    "acc": 86.55,
+    "mpki": 26.902
+   },
+   "large": {
+    "miss": 312931,
+    "acc": 68.71,
+    "mpki": 62.606
+   },
+   "loops": {
+    "miss": 160,
+    "acc": 99.98,
+    "mpki": 0.032
+   },
+   "mixed": {
+    "miss": 65657,
+    "acc": 93.43,
+    "mpki": 13.131
+   }
+  },
+  "syn_mpki": 20.57616666666667,
+  "syn_acc": 89.71333333333332,
+  "lu_cb_mpki": 0.129,
+  "lu_cb_acc": 99.93666666666667,
+  "lu_ncb_mpki": 0.104,
+  "lu_ncb_acc": 99.94833333333332,
+  "group": "size_mine",
+  "key": 13
+ },
+ {
+  "name": "14",
+  "bits": 65330,
+  "syn": {
+   "alternate": {
+    "miss": 42700,
+    "acc": 95.73,
+    "mpki": 8.542
+   },
+   "biased": {
+    "miss": 61254,
+    "acc": 93.87,
+    "mpki": 12.253
+   },
+   "correlated": {
+    "miss": 134468,
+    "acc": 86.55,
+    "mpki": 26.902
+   },
+   "large": {
+    "miss": 263879,
+    "acc": 73.61,
+    "mpki": 52.793
+   },
+   "loops": {
+    "miss": 160,
+    "acc": 99.98,
+    "mpki": 0.032
+   },
+   "mixed": {
+    "miss": 65338,
+    "acc": 93.47,
+    "mpki": 13.067
+   }
+  },
+  "syn_mpki": 18.9315,
+  "syn_acc": 90.53500000000001,
+  "lu_cb_mpki": 0.128,
+  "lu_cb_acc": 99.93666666666667,
+  "lu_ncb_mpki": 0.106,
+  "lu_ncb_acc": 99.94833333333332,
+  "group": "size_mine",
+  "key": 14
+ },
+ {
+  "name": "16",
+  "bits": 65330,
+  "syn": {
+   "alternate": {
+    "miss": 42691,
+    "acc": 95.73,
+    "mpki": 8.54
+   },
+   "biased": {
+    "miss": 61276,
+    "acc": 93.87,
+    "mpki": 12.258
+   },
+   "correlated": {
+    "miss": 133996,
+    "acc": 86.6,
+    "mpki": 26.808
+   },
+   "large": {
+    "miss": 264995,
+    "acc": 73.5,
+    "mpki": 53.016
+   },
+   "loops": {
+    "miss": 160,
+    "acc": 99.98,
+    "mpki": 0.032
+   },
+   "mixed": {
+    "miss": 65639,
+    "acc": 93.44,
+    "mpki": 13.127
+   }
+  },
+  "syn_mpki": 18.9635,
+  "syn_acc": 90.52,
+  "lu_cb_mpki": 0.146,
+  "lu_cb_acc": 99.92999999999999,
+  "lu_ncb_mpki": 0.108,
+  "lu_ncb_acc": 99.94666666666666,
+  "group": "hist_mine",
+  "key": 16
+ },
+ {
+  "name": "32",
+  "bits": 65330,
+  "syn": {
+   "alternate": {
+    "miss": 43021,
+    "acc": 95.7,
+    "mpki": 8.606
+   },
+   "biased": {
+    "miss": 61413,
+    "acc": 93.86,
+    "mpki": 12.285
+   },
+   "correlated": {
+    "miss": 134447,
+    "acc": 86.56,
+    "mpki": 26.898
+   },
+   "large": {
+    "miss": 264348,
+    "acc": 73.57,
+    "mpki": 52.886
+   },
+   "loops": {
+    "miss": 160,
+    "acc": 99.98,
+    "mpki": 0.032
+   },
+   "mixed": {
+    "miss": 65819,
+    "acc": 93.42,
+    "mpki": 13.163
+   }
+  },
+  "syn_mpki": 18.978333333333335,
+  "syn_acc": 90.515,
+  "lu_cb_mpki": 0.129,
+  "lu_cb_acc": 99.935,
+  "lu_ncb_mpki": 0.108,
+  "lu_ncb_acc": 99.945,
+  "group": "hist_mine",
+  "key": 32
+ },
+ {
+  "name": "48",
+  "bits": 65330,
+  "syn": {
+   "alternate": {
+    "miss": 43121,
+    "acc": 95.69,
+    "mpki": 8.626
+   },
+   "biased": {
+    "miss": 61312,
+    "acc": 93.87,
+    "mpki": 12.265
+   },
+   "correlated": {
+    "miss": 134108,
+    "acc": 86.59,
+    "mpki": 26.83
+   },
+   "large": {
+    "miss": 265011,
+    "acc": 73.5,
+    "mpki": 53.019
+   },
+   "loops": {
+    "miss": 160,
+    "acc": 99.98,
+    "mpki": 0.032
+   },
+   "mixed": {
+    "miss": 66294,
+    "acc": 93.37,
+    "mpki": 13.258
+   }
+  },
+  "syn_mpki": 19.005,
+  "syn_acc": 90.5,
+  "lu_cb_mpki": 0.128,
+  "lu_cb_acc": 99.93833333333333,
+  "lu_ncb_mpki": 0.107,
+  "lu_ncb_acc": 99.94666666666666,
+  "group": "hist_mine",
+  "key": 48
+ },
+ {
+  "name": "72",
+  "bits": 65330,
+  "syn": {
+   "alternate": {
+    "miss": 42819,
+    "acc": 95.72,
+    "mpki": 8.566
+   },
+   "biased": {
+    "miss": 61198,
+    "acc": 93.88,
+    "mpki": 12.242
+   },
+   "correlated": {
+    "miss": 134335,
+    "acc": 86.57,
+    "mpki": 26.876
+   },
+   "large": {
+    "miss": 264144,
+    "acc": 73.59,
+    "mpki": 52.846
+   },
+   "loops": {
+    "miss": 161,
+    "acc": 99.98,
+    "mpki": 0.032
+   },
+   "mixed": {
+    "miss": 66198,
+    "acc": 93.38,
+    "mpki": 13.239
+   }
+  },
+  "syn_mpki": 18.966833333333334,
+  "syn_acc": 90.52,
+  "lu_cb_mpki": 0.135,
+  "lu_cb_acc": 99.93,
+  "lu_ncb_mpki": 0.108,
+  "lu_ncb_acc": 99.945,
+  "group": "hist_mine",
+  "key": 72
+ },
+ {
+  "name": "100",
+  "bits": 65330,
+  "syn": {
+   "alternate": {
+    "miss": 42651,
+    "acc": 95.73,
+    "mpki": 8.532
+   },
+   "biased": {
+    "miss": 61247,
+    "acc": 93.88,
+    "mpki": 12.252
+   },
+   "correlated": {
+    "miss": 134181,
+    "acc": 86.58,
+    "mpki": 26.845
+   },
+   "large": {
+    "miss": 265359,
+    "acc": 73.46,
+    "mpki": 53.089
+   },
+   "loops": {
+    "miss": 160,
+    "acc": 99.98,
+    "mpki": 0.032
+   },
+   "mixed": {
+    "miss": 65919,
+    "acc": 93.41,
+    "mpki": 13.183
+   }
+  },
+  "syn_mpki": 18.988833333333332,
+  "syn_acc": 90.50666666666666,
+  "lu_cb_mpki": 0.121,
+  "lu_cb_acc": 99.93833333333333,
+  "lu_ncb_mpki": 0.105,
+  "lu_ncb_acc": 99.95,
+  "group": "hist_mine",
+  "key": 100
+ },
+ {
+  "name": "140",
+  "bits": 65330,
+  "syn": {
+   "alternate": {
+    "miss": 42700,
+    "acc": 95.73,
+    "mpki": 8.542
+   },
+   "biased": {
+    "miss": 61254,
+    "acc": 93.87,
+    "mpki": 12.253
+   },
+   "correlated": {
+    "miss": 134468,
+    "acc": 86.55,
+    "mpki": 26.902
+   },
+   "large": {
+    "miss": 263879,
+    "acc": 73.61,
+    "mpki": 52.793
+   },
+   "loops": {
+    "miss": 160,
+    "acc": 99.98,
+    "mpki": 0.032
+   },
+   "mixed": {
+    "miss": 65338,
+    "acc": 93.47,
+    "mpki": 13.067
+   }
+  },
+  "syn_mpki": 18.9315,
+  "syn_acc": 90.53500000000001,
+  "lu_cb_mpki": 0.128,
+  "lu_cb_acc": 99.93666666666667,
+  "lu_ncb_mpki": 0.106,
+  "lu_ncb_acc": 99.94833333333332,
+  "group": "hist_mine",
+  "key": 140
+ },
+ {
+  "name": "180",
+  "bits": 65330,
+  "syn": {
+   "alternate": {
+    "miss": 42884,
+    "acc": 95.71,
+    "mpki": 8.579
+   },
+   "biased": {
+    "miss": 61237,
+    "acc": 93.88,
+    "mpki": 12.25
+   },
+   "correlated": {
+    "miss": 134303,
+    "acc": 86.57,
+    "mpki": 26.869
+   },
+   "large": {
+    "miss": 264749,
+    "acc": 73.53,
+    "mpki": 52.967
+   },
+   "loops": {
+    "miss": 160,
+    "acc": 99.98,
+    "mpki": 0.032
+   },
+   "mixed": {
+    "miss": 65932,
+    "acc": 93.41,
+    "mpki": 13.186
+   }
+  },
+  "syn_mpki": 18.9805,
+  "syn_acc": 90.51333333333332,
+  "lu_cb_mpki": 0.126,
+  "lu_cb_acc": 99.93666666666667,
+  "lu_ncb_mpki": 0.104,
+  "lu_ncb_acc": 99.95,
+  "group": "hist_mine",
+  "key": 180
+ },
+ {
+  "name": "no loop predictor",
+  "bits": 65330,
+  "syn": {
+   "alternate": {
+    "miss": 42699,
+    "acc": 95.73,
+    "mpki": 8.542
+   },
+   "biased": {
+    "miss": 61253,
+    "acc": 93.87,
+    "mpki": 12.253
+   },
+   "correlated": {
+    "miss": 134463,
+    "acc": 86.55,
+    "mpki": 26.901
+   },
+   "large": {
+    "miss": 263879,
+    "acc": 73.61,
+    "mpki": 52.793
+   },
+   "loops": {
+    "miss": 38333,
+    "acc": 96.17,
+    "mpki": 7.663
+   },
+   "mixed": {
+    "miss": 107335,
+    "acc": 89.27,
+    "mpki": 21.466
+   }
+  },
+  "syn_mpki": 21.602999999999998,
+  "syn_acc": 89.2,
+  "lu_cb_mpki": 0.857,
+  "lu_cb_acc": 99.57333333333334,
+  "lu_ncb_mpki": 0.934,
+  "lu_ncb_acc": 99.53166666666668,
+  "group": "ablation",
+  "key": "no loop predictor"
+ },
+ {
+  "name": "uniform allocation (1 in 4)",
+  "bits": 65330,
+  "syn": {
+   "alternate": {
+    "miss": 42741,
+    "acc": 95.73,
+    "mpki": 8.55
+   },
+   "biased": {
+    "miss": 60875,
+    "acc": 93.91,
+    "mpki": 12.178
+   },
+   "correlated": {
+    "miss": 134411,
+    "acc": 86.56,
+    "mpki": 26.891
+   },
+   "large": {
+    "miss": 265275,
+    "acc": 73.47,
+    "mpki": 53.072
+   },
+   "loops": {
+    "miss": 160,
+    "acc": 99.98,
+    "mpki": 0.032
+   },
+   "mixed": {
+    "miss": 65031,
+    "acc": 93.5,
+    "mpki": 13.005
+   }
+  },
+  "syn_mpki": 18.954666666666668,
+  "syn_acc": 90.52499999999999,
+  "lu_cb_mpki": 0.141,
+  "lu_cb_acc": 99.92833333333333,
+  "lu_ncb_mpki": 0.106,
+  "lu_ncb_acc": 99.94833333333332,
+  "group": "ablation",
+  "key": "uniform allocation (1 in 4)"
+ },
+ {
+  "name": "t0 = 512 entries, 8-bit tag",
+  "bits": 62130,
+  "syn": {
+   "alternate": {
+    "miss": 43271,
+    "acc": 95.67,
+    "mpki": 8.656
+   },
+   "biased": {
+    "miss": 61277,
+    "acc": 93.87,
+    "mpki": 12.258
+   },
+   "correlated": {
+    "miss": 134602,
+    "acc": 86.54,
+    "mpki": 26.929
+   },
+   "large": {
+    "miss": 272748,
+    "acc": 72.73,
+    "mpki": 54.567
+   },
+   "loops": {
+    "miss": 160,
+    "acc": 99.98,
+    "mpki": 0.032
+   },
+   "mixed": {
+    "miss": 66276,
+    "acc": 93.37,
+    "mpki": 13.254
+   }
+  },
+  "syn_mpki": 19.282666666666668,
+  "syn_acc": 90.36000000000001,
+  "lu_cb_mpki": 0.131,
+  "lu_cb_acc": 99.93333333333334,
+  "lu_ncb_mpki": 0.106,
+  "lu_ncb_acc": 99.94833333333332,
+  "group": "ablation",
+  "key": "t0 = 512 entries, 8-bit tag"
+ },
+ {
+  "name": "no own-outcome bit in t2",
+  "bits": 65330,
+  "syn": {
+   "alternate": {
+    "miss": 73589,
+    "acc": 92.64,
+    "mpki": 14.721
+   },
+   "biased": {
+    "miss": 61054,
+    "acc": 93.89,
+    "mpki": 12.213
+   },
+   "correlated": {
+    "miss": 133929,
+    "acc": 86.61,
+    "mpki": 26.794
+   },
+   "large": {
+    "miss": 262603,
+    "acc": 73.74,
+    "mpki": 52.537
+   },
+   "loops": {
+    "miss": 160,
+    "acc": 99.98,
+    "mpki": 0.032
+   },
+   "mixed": {
+    "miss": 89842,
+    "acc": 91.02,
+    "mpki": 17.967
+   }
+  },
+  "syn_mpki": 20.710666666666665,
+  "syn_acc": 89.64666666666666,
+  "lu_cb_mpki": 0.13,
+  "lu_cb_acc": 99.935,
+  "lu_ncb_mpki": 0.177,
+  "lu_ncb_acc": 99.91166666666668,
+  "group": "ablation",
+  "key": "no own-outcome bit in t2"
+ },
+ {
+  "name": "always use provider (no u==0 fallback)",
+  "bits": 65330,
+  "syn": {
+   "alternate": {
+    "miss": 49778,
+    "acc": 95.02,
+    "mpki": 9.958
+   },
+   "biased": {
+    "miss": 70124,
+    "acc": 92.99,
+    "mpki": 14.028
+   },
+   "correlated": {
+    "miss": 134618,
+    "acc": 86.54,
+    "mpki": 26.932
+   },
+   "large": {
+    "miss": 266941,
+    "acc": 73.31,
+    "mpki": 53.405
+   },
+   "loops": {
+    "miss": 181,
+    "acc": 99.98,
+    "mpki": 0.036
+   },
+   "mixed": {
+    "miss": 69335,
+    "acc": 93.07,
+    "mpki": 13.866
+   }
+  },
+  "syn_mpki": 19.704166666666666,
+  "syn_acc": 90.15166666666666,
+  "lu_cb_mpki": 0.136,
+  "lu_cb_acc": 99.93333333333334,
+  "lu_ncb_mpki": 0.104,
+  "lu_ncb_acc": 99.95,
+  "group": "ablation",
+  "key": "always use provider (no u==0 fallback)"
+ }
+]
