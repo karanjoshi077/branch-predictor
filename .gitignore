@@ -1,0 +1,4 @@
+bpsim/
+trace1/
+*.o
+__pycache__/
